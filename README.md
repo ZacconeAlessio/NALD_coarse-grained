@@ -252,3 +252,7 @@ If you use this code in your research, please cite:
 This code is provided for academic and research purposes only.
 
 Users are free to use and modify the code with appropriate citation to the original publications.
+
+## Stay updated
+
+[Follow Alessio Zaccone on GitHub](https://github.com/ZacconeAlessio) for new research software, analytical models and reproducible examples in nonaffine elasticity, glass physics, rheology and jamming.
