@@ -253,6 +253,13 @@ This code is provided for academic and research purposes only.
 
 Users are free to use and modify the code with appropriate citation to the original publications.
 
+## Explore related research software
+
+- [NALD_atomistic](https://github.com/ZacconeAlessio/NALD_atomistic) — Atomistic viscoelasticity and experimental time-scale bridging.
+- [NALD_viscosity](https://github.com/ZacconeAlessio/NALD_viscosity) — Microscopic shear viscosity and developing bulk-viscosity tools.
+- [FIS-atomistic](https://github.com/ZacconeAlessio/FIS-atomistic) — Local inversion symmetry and affine-force imbalance.
+- [Nonaffine-Elasticity-and-Jamming](https://github.com/ZacconeAlessio/Nonaffine-Elasticity-and-Jamming) — Interactive examples of rigidity and jamming.
+
 ## Stay updated
 
 [Follow Alessio Zaccone on GitHub](https://github.com/ZacconeAlessio) for new research software, analytical models and reproducible examples in nonaffine elasticity, glass physics, rheology and jamming.
