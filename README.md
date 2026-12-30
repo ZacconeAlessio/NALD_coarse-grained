@@ -263,3 +263,10 @@ Users are free to use and modify the code with appropriate citation to the origi
 ## Stay updated
 
 [Follow Alessio Zaccone on GitHub](https://github.com/ZacconeAlessio) for new research software, analytical models and reproducible examples in nonaffine elasticity, glass physics, rheology and jamming.
+
+## Research background and original publications
+
+- [Microscopic viscoelasticity and affine-force correlations (2017)](https://zacconealessio.github.io/paper-viscoelasticity-2017.html)
+- [Viscosity theory (2023), including published erratum](https://zacconealessio.github.io/paper-nonaffine-viscosity-2023.html)
+
+These pages provide bibliographic details, physical assumptions and links to the original journal articles.
