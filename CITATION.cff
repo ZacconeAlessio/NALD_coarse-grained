@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: NALD coarse-grained
+message: "If you use this software, cite the publications appropriate to the method and material studied; see README."
+type: software
+authors:
+  - given-names: Ankit
+    family-names: Singh
+  - given-names: Vinay
+    family-names: Vaibhav
+  - given-names: Timothy W.
+    family-names: Sirk
+  - given-names: Alessio
+    family-names: Zaccone
+    orcid: "https://orcid.org/0000-0002-6673-7043"
+repository-code: "https://github.com/ZacconeAlessio/NALD_coarse-grained"
+keywords:
+  - nonaffine lattice dynamics
+  - viscoelasticity
+  - polymer melts
+  - shear viscosity
+  - affine-force correlator
+preferred-citation:
+  type: article
+  title: "Viscosity of polymer melts using non-affine theory based on vibrational modes"
+  authors:
+    - given-names: Ankit
+      family-names: Singh
+    - given-names: Vinay
+      family-names: Vaibhav
+    - given-names: Timothy W.
+      family-names: Sirk
+    - given-names: Alessio
+      family-names: Zaccone
+  journal: "The Journal of Chemical Physics"
+  volume: 162
+  year: 2025
+  doi: "10.1063/5.0272171"
